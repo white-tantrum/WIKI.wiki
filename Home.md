@@ -1,4 +1,4 @@
 **Project Ideas**
-* [Tracks]
+* [[Tracks]]
 * Fan fiction
 * 
